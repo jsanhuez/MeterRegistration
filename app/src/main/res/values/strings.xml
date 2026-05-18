@@ -1,0 +1,17 @@
+<resources>
+    <string name="app_name">Registro de Medidores</string>
+    <string name="title_list">Registro de Medidores</string>
+    <string name="title_form">Registro Medidor</string>
+    <string name="label_meter_value">Medidor</string>
+    <string name="label_date">Fecha</string>
+    <string name="label_meter_type">Medidor de:</string>
+    <string name="type_water">Agua</string>
+    <string name="type_light">Luz</string>
+    <string name="type_gas">Gas</string>
+    <string name="btn_save">Registrar medición</string>
+    <string name="btn_add">Agregar</string>
+    <string name="btn_language">EN</string>
+    <string name="hint_value">Ingrese valor</string>
+    <string name="hint_date">AAAA-MM-DD</string>
+    <string name="empty_list">Ingresa un registro</string>
+</resources>

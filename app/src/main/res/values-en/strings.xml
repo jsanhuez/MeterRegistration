@@ -1,0 +1,17 @@
+<resources>
+    <string name="app_name">Meter Registration</string>
+    <string name="title_list">Meter Records</string>
+    <string name="title_form">New Record</string>
+    <string name="label_meter_value">Meter Value</string>
+    <string name="label_date">Date</string>
+    <string name="label_meter_type">Meter of:</string>
+    <string name="type_water">Water</string>
+    <string name="type_light">Electricity</string>
+    <string name="type_gas">Gas</string>
+    <string name="btn_save">Save Record</string>
+    <string name="btn_add">Add</string>
+    <string name="btn_language">ES</string>
+    <string name="hint_value">Enter value</string>
+    <string name="hint_date">YYYY-MM-DD</string>
+    <string name="empty_list">No records yet. Please add one.</string>
+</resources>
